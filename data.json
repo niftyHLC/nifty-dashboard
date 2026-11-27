@@ -1,34 +1,34 @@
 {
-    "dataStatus": "WAITING",
-    "bhavcopyReady": false,
-    "currentDate": "27 NOV 2026",
+    "dataStatus": "SUCCESS",
+    "bhavcopyReady": true,
+    "currentDate": "30 NOV 2026",
     "expiryDate": "2026-12-01",
-    "spotPrice": 25884.5,
-    "hlcAtmStrike": 25950,
-    "ivAtmStrike": 25900,
+    "spotPrice": 25607.19921875,
+    "hlcAtmStrike": 25600,
+    "ivAtmStrike": 25600,
     "ivTvBoundaryVerification": {
         "status": "UNVERIFIED",
         "method": "NEAREST_AVAILABLE_UPSTOX_STRIKE",
         "reason": "No dated NSE boundary observation was supplied; visual match cannot be guaranteed."
     },
     "ce": {
-        "high": 226.85,
-        "close": 166.7,
-        "low": 105.8,
-        "iv": 15.76,
-        "hc": 60.15,
-        "cl": 60.9,
+        "high": 367.65,
+        "close": 140.55,
+        "low": 134.0,
+        "iv": 12.51,
+        "hc": 227.1,
+        "cl": 6.55,
         "dominance": "NEUTRAL",
         "themeColor": "orange",
         "tagClass": "tag-neutral"
     },
     "pe": {
-        "high": 350.95,
-        "close": 185.4,
-        "low": 169.6,
-        "iv": 13.57,
-        "hc": 165.55,
-        "cl": 15.8,
+        "high": 163.0,
+        "close": 151.55,
+        "low": 57.25,
+        "iv": 15.66,
+        "hc": 11.45,
+        "cl": 94.3,
         "dominance": "NEUTRAL",
         "themeColor": "orange",
         "tagClass": "tag-neutral"
@@ -37,52 +37,52 @@
     "ceClass": "tag-neutral",
     "peTag": "NEUTRAL",
     "peClass": "tag-neutral",
-    "bannerTotal": 18.7,
+    "bannerTotal": 11.0,
     "asymmetricTimeValue": {
-        "total": 306.1,
-        "ceStrike": 25950,
-        "ceLtp": 168.5,
-        "peStrike": 25850,
-        "peLtp": 137.6
+        "total": 255.4,
+        "ceStrike": 25650,
+        "ceLtp": 122.0,
+        "peStrike": 25550,
+        "peLtp": 133.4
     },
-    "minSupply": 26116.7,
-    "minDemand": 25764.6,
-    "maxSupply": 26302.1,
-    "maxDemand": 25597.9,
+    "minSupply": 25740.55,
+    "minDemand": 25448.45,
+    "maxSupply": 25892.1,
+    "maxDemand": 25307.9,
     "sellersArea": {
-        "min": 26116.7,
-        "max": 26302.1,
-        "validUnbrokenHighs": []
+        "min": 25740.55,
+        "max": 25892.1,
+        "validUnbrokenHighs": [
+            25909.15,
+            25992.6
+        ]
     },
     "buyersArea": {
-        "min": 25764.6,
-        "max": 25597.9
+        "min": 25448.45,
+        "max": 25307.9
     },
     "weeklyZones": {
-        "line1": 26169.0,
-        "line2": 25546.8
+        "line1": 25892.1,
+        "line2": 25387.6
     },
     "monthlyZones": {
-        "line1": 26718.45,
-        "line2": 24997.3
+        "line1": 26459.85,
+        "line2": 24849.15
     },
-    "spotHigh": 25974.94921875,
-    "spotLow": 25733.5,
-    "spotDifference": 241.45,
-    "earthLevel": 63.04,
+    "spotHigh": 25909.150390625,
+    "spotLow": 25565.900390625,
+    "spotDifference": 343.25,
+    "earthLevel": 89.62,
     "sniper1": {
-        "strike": 25900,
-        "ce": 192.4,
-        "pe": 160.8,
-        "otmCeStrike": 26000,
-        "otmPeStrike": 25800,
-        "otmCe": 143.8,
-        "otmPe": 119.6,
-        "value": 131.7
+        "strike": 25600,
+        "ce": 140.55,
+        "pe": 151.55,
+        "otmCeStrike": 25700,
+        "otmPeStrike": 25500,
+        "otmCe": 100.65,
+        "otmPe": 103.2,
+        "value": 101.93
     },
     "optionRowsParsed": 2134,
-    "bhavcopyTradeDate": "2026-11-26",
-    "waitingMessage": "Data Not Ready Yet - NSE Bhavcopy is not available/valid yet.",
-    "waitingTradeDate": "2026-11-27",
-    "waitingSince": "2026-11-27T15:35:38.407733+05:30"
+    "bhavcopyTradeDate": "2026-11-27"
 }
