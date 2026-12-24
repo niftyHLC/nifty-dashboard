@@ -1,6 +1,6 @@
 {
-    "dataStatus": "SUCCESS",
-    "bhavcopyReady": true,
+    "dataStatus": "WAITING",
+    "bhavcopyReady": false,
     "currentDate": "24 DEC 2026",
     "expiryDate": "2026-12-29",
     "spotPrice": 25526.0,
@@ -84,5 +84,8 @@
         "value": 88.6
     },
     "optionRowsParsed": 1828,
-    "bhavcopyTradeDate": "2026-12-23"
+    "bhavcopyTradeDate": "2026-12-23",
+    "waitingMessage": "Data Not Ready Yet - NSE Bhavcopy is not available/valid yet.",
+    "waitingTradeDate": "2026-12-24",
+    "waitingSince": "2026-12-24T15:35:43.990829+05:30"
 }
